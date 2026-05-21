@@ -1,0 +1,5 @@
+name=input("你叫什么名字？")
+age=input("你今年几岁？")
+print("你好，"+name+"!")
+print("等你考上AI硕士的时候，你大概"+str(int(age)+2)+"岁了。")
+print("加油！")      
